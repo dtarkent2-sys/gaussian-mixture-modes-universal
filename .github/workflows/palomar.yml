@@ -9,9 +9,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: dtarkent2-sys/gaussian-mixture-modes-universal
-      commit: '9d1b27bb523c3017700c19b9ff233781e5e0d66c'
+      commit: '31d62732fb8429bc0df5b922c4df3b015c9df5f7'
       pipeline_commit: 'e54accd4d2753bddebc7a485cad6f6ca73ec6df5'
-      request_id: gmmunv9d1b27
+      request_id: gmmunv31d627
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

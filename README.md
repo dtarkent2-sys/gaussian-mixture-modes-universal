@@ -2,7 +2,7 @@
 
 **David Tarkenton** · December 2026
 
-**Manuscript:** David Tarkenton, *Exceeding the Sturmfels Conjectured Bound for Gaussian Mixture Modes in All Dimensions $d \ge 2$*, December 2026 (not included in this snapshot) · [Lean statements](Challenge.lean) · [Proofs](src/Main.lean)
+**[Read the preprint (PDF, 27 pages)](paper.pdf)** · [Lean statements](Challenge.lean) · [Proofs](src/Main.lean)
 
 Lean 4.35.0 · Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679` · [Code license (Apache-2.0)](LICENSE)
 
@@ -74,5 +74,12 @@ Agent and Proof Finder (an AI proof campaign with an adversarial AI manuscript
 referee). No independent human peer review is claimed. See
 [formalization.yaml](formalization.yaml) for attribution, sources and scope.
 
-The [Apache-2.0 license](LICENSE) covers the entire submitted snapshot. The
-manuscript is cited above but is not included in this snapshot.
+## Citation and licensing
+
+Tarkenton, David (2026). *Exceeding the Sturmfels Conjectured Bound for
+Gaussian Mixture Modes in All Dimensions d ≥ 2*. [Preprint](paper.pdf).
+
+The [Apache-2.0 license](LICENSE) applies to the Lean project. The manuscript
+has [separate terms](LICENSE-paper.md).
+
+[Palomar record](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000168&version=1) · [Verified source snapshot](https://github.com/dtarkent2-sys/gaussian-mixture-modes-universal/tree/31d62732fb8429bc0df5b922c4df3b015c9df5f7)
